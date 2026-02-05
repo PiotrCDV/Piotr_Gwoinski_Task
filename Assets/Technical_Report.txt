@@ -1,0 +1,136 @@
+TECHNICAL PROJECT REPORT | Generated: 2026-02-05 12:56:18
+
+[APARTMENT] A-0-1
+------------------------------------------------------------
+  Status: ISSUES DETECTED
+    - [Architecture]: EventSystem should be at root, not a child of 'Walls'
+------------------------------------------------------------
+
+[APARTMENT] A-0-2
+------------------------------------------------------------
+  Status: ISSUES DETECTED
+    - [Architecture]: EventSystem should be at root, not a child of 'Walls'
+------------------------------------------------------------
+
+[APARTMENT] A-0-3
+------------------------------------------------------------
+  Status: ISSUES DETECTED
+    - [Graphics]: Missing material in 'Flat_Rock_01 (1)'
+    - [Architecture]: EventSystem should be at root, not a child of 'Walls'
+------------------------------------------------------------
+
+[APARTMENT] A-1-1
+------------------------------------------------------------
+  Status: ISSUES DETECTED
+    - [Architecture]: EventSystem should be at root, not a child of 'Walls'
+------------------------------------------------------------
+
+[APARTMENT] A-1-2
+------------------------------------------------------------
+  Status: ISSUES DETECTED
+    - [Architecture]: EventSystem should be at root, not a child of 'Walls'
+------------------------------------------------------------
+
+[APARTMENT] A-2-1
+------------------------------------------------------------
+  Status: ISSUES DETECTED
+    - [Scale]: Negative scale in 'Flat_Ground_01' ((-1.00, -1.00, -1.00))
+    - [Architecture]: EventSystem should be at root, not a child of 'Walls'
+------------------------------------------------------------
+
+[APARTMENT] A-2-2
+------------------------------------------------------------
+  Status: ISSUES DETECTED
+    - [Missing Prefab]: Flat_Rock_01 1
+    - [Missing Prefab]: Flat_Rock_01 1 (1)
+    - [Architecture]: EventSystem should be at root, not a child of 'Walls'
+------------------------------------------------------------
+
+[APARTMENT] B-0-1
+------------------------------------------------------------
+  Status: ISSUES DETECTED
+    - [Architecture]: EventSystem should be at root, not a child of 'Walls'
+------------------------------------------------------------
+
+[APARTMENT] B-0-2
+------------------------------------------------------------
+  Status: ISSUES DETECTED
+    - [Critical]: Missing Scripts (1) in 'Main Camera'
+    - [Critical]: Missing Scripts (1) in 'Directional Light'
+    - [Critical]: Missing Scripts (1) in 'Flat_Rock_01'
+    - [Architecture]: EventSystem should be at root, not a child of 'Walls'
+------------------------------------------------------------
+
+[APARTMENT] B-1-1
+------------------------------------------------------------
+  Status: ISSUES DETECTED
+    - [Graphics]: Missing material in 'Flat_Well_01 (1)'
+    - [Geometry]: Missing sharedMesh in 'Flat_Well_01 (1)'
+    - [Architecture]: EventSystem should be at root, not a child of 'Walls'
+------------------------------------------------------------
+
+[APARTMENT] B-1-2
+------------------------------------------------------------
+  Status: ISSUES DETECTED
+    - [Architecture]: EventSystem should be at root, not a child of 'Walls'
+    - [Geometry]: Missing sharedMesh in 'Mixed_Rock_01'
+------------------------------------------------------------
+
+[APARTMENT] B-1-3
+------------------------------------------------------------
+  Status: ISSUES DETECTED
+    - [Architecture]: EventSystem should be at root, not a child of 'Walls'
+------------------------------------------------------------
+
+[APARTMENT] B-1-4
+------------------------------------------------------------
+  Status: ISSUES DETECTED
+    - [Architecture]: EventSystem should be at root, not a child of 'Walls'
+------------------------------------------------------------
+
+[APARTMENT] B-2-1
+------------------------------------------------------------
+  Status: ISSUES DETECTED
+    - [Geometry]: Missing sharedMesh in 'Cube'
+    - [Geometry]: Missing sharedMesh in 'Cube (1)'
+    - [Geometry]: Missing sharedMesh in 'Cube (2)'
+    - [Geometry]: Missing sharedMesh in 'Cube (3)'
+    - [Architecture]: EventSystem should be at root, not a child of 'Walls'
+------------------------------------------------------------
+
+[APARTMENT] C-0-1
+------------------------------------------------------------
+  Status: ISSUES DETECTED
+    - [Architecture]: EventSystem should be at root, not a child of 'Walls'
+------------------------------------------------------------
+
+[APARTMENT] C-0-2
+------------------------------------------------------------
+  Status: ISSUES DETECTED
+    - [Architecture]: EventSystem should be at root, not a child of 'Walls'
+------------------------------------------------------------
+
+[APARTMENT] C-0-3
+------------------------------------------------------------
+  Status: ISSUES DETECTED
+    - [Architecture]: EventSystem should be at root, not a child of 'Walls'
+------------------------------------------------------------
+
+[APARTMENT] C-1-1
+------------------------------------------------------------
+  Status: ISSUES DETECTED
+    - [Architecture]: EventSystem should be at root, not a child of 'Walls'
+------------------------------------------------------------
+
+[APARTMENT] C-1-2
+------------------------------------------------------------
+  Status: ISSUES DETECTED
+    - [Scale]: Negative scale in 'Flat_Well_01' ((-1.00, -1.00, 1.00))
+    - [Architecture]: EventSystem should be at root, not a child of 'Walls'
+------------------------------------------------------------
+
+[MAIN SCENE] Rolnicza21
+------------------------------------------------------------
+  Status: OK
+------------------------------------------------------------
+
